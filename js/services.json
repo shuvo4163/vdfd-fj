@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "youtube",
+    "ServiceUrl": "https://www.youtube.com/",
+    "MobileSupport": false,
+    "TestUrls": [
+      {
+        "Url": "https://www.youtube.com/watch?v=eAo8gnUCWzE"
+      }
+    ]
+  },
+  {
+    "Name": "Facebook",
+    "ServiceUrl": "https://www.facebook.com",
+    "TestUrls": [
+      {
+        "Url": "https://www.facebook.com/1080471110/videos/10220133218335617/"
+      },
+      {
+        "Url": "https://www.facebook.com/LinkedIn/videos/1768400119850186/"
+      }
+    ]
+  },
+  {
+    "Name": "instagram",
+    "ServiceUrl": "https://www.instagram.com/",
+    "TestUrls": [
+      {
+        "Url": "https://www.instagram.com/reel/CErRDiWg2lR/"
+      }
+    ]
+  },
+  {
+    "Name": "Tiktok",
+    "ServiceUrl": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically&hl=en_IN&gl=US",
+    "TestUrls": [
+      {
+        "Url": "https://vm.tiktok.com/vYGJYb/"
+      }
+    ]
+  }
+]
